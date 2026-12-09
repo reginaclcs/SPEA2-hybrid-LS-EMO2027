@@ -63,4 +63,4 @@ The figures are released under the [Creative Commons Attribution 4.0 Internation
 
 ## Contact
 
-Regina Carla Sousa, Department of Mathematics, Federal University of Ouro Preto (UFOP), Brazil.
+Regina Carla Sousa, Department of Mathematics, Universidade Federal de Ouro Preto (UFOP), Brazil.
